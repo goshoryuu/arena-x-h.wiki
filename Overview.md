@@ -37,4 +37,4 @@ For brevity and consistency, [numpad notation](http://www.dustloop.com/wiki/inde
 ![numpadNotationBlack](https://github.com/goshoryuu/arena-x-h/assets/168238076/3681f984-d208-498e-b085-154448e7bd87)
 
 ***
-![before](https://github.com/goshoryuu/arena-x-h/assets/168238076/0d456f10-2c64-4c2d-b5f1-5facbae64888)
+![before](https://github.com/goshoryuu/arena-x-h/assets/168238076/96bf56e7-be17-4526-ba3d-1359636ce2f2)
