@@ -14,10 +14,10 @@ Ko-enhanced normals, special moves, offensive Nen abilities, and Signature Arts 
 | crouch                | 1/2/3               |
 | jump                  | 7/8/9               |
 | hop                   | 7/8/9 ~ 1/2/3/4/5/6 |
-| hop (alt.)            | 1/2/3 + BC          |
+| hop (alt. input)            | 1/2/3 + BC          |
 | enhanced jump         | 5 ~ 1/2/3 ~ 7/8/9   |
 | enhanced hop          | 5 ~ 1/2/3 ~ hop     |
-| enhanced hop (alt.)   | 4/5/6 + BC          |
+| enhanced hop (alt. input)   | 4/5/6 + BC          |
 | wall-jump             | j.9                 |
 
 **Backdashes** have some startup invincibility, making them helpful for avoiding attacks,
