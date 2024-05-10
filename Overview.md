@@ -26,7 +26,7 @@ Some universal actions require a combination of buttons. These techniques and me
 |      back + ⒶⒹ      | backward throw |
 |      forward + ⒶⒷ      |  forward dash  |
 |      back + ⒶⒷ      |    backdash    |
-|    down-right or down-left + ⒷⒸ   |       hop      |
+|    ⬊ or down-left + ⒷⒸ   |       hop      |
 |        ⒸⒹ        |   Gyo vision   |
 |        ⒶⒷⒸ       |   Ryu cancel   |
 | half-circle forward + ⒶⒷ or ⒸⒹ |  Signature Art |
