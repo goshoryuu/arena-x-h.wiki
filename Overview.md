@@ -24,12 +24,12 @@ Some universal actions require a combination of buttons. These techniques and me
 |:----------------:|:--------------:|
 |        ⒶⒹ        |      throw     |
 |      ← + ⒶⒹ      | backward throw |
-|      🡒 + ⒶⒷ      |  forward dash  |
-|      🡐 + ⒶⒷ      |    backdash    |
-|    🡖 or 🡗 + ⒷⒸ   |       hop      |
+|      → + ⒶⒷ      |  forward dash  |
+|      ← + ⒶⒷ      |    backdash    |
+|    ↘ or ↙ + ⒷⒸ   |       hop      |
 |        ⒸⒹ        |   Gyo vision   |
 |        ⒶⒷⒸ       |   Ryu cancel   |
-| 🡐🡗🡓🡖🡒 + ⒶⒷ or ⒸⒹ |  Signature Art |
+| ←↙↓↘→ + ⒶⒷ or ⒸⒹ |  Signature Art |
 
 ## Numerical Notation
 For brevity and consistency, [numpad notation](http://www.dustloop.com/wiki/index.php/Notation) will be used to transcribe inputs.
