@@ -14,7 +14,7 @@ As is with basic normals, most command normals can be jump-canceled on hit.
 ## 3.3: Normal Attack Archetypes
 Although normals vary between each character, there are some common archetypes:
 
-**[Overhead](https://glossary.infil.net/?t=Overhead Attack)**: Every character has an overhead move that must be blocked high. Unlike most normals, overheads generally cannot jump-cancel or chain into normals, specials, or Signature Arts. However, they can sometimes [link](https://glossary.infil.net/?t=Link) into light normals; this is easier if the overhead is landed [meaty](https://glossary.infil.net/?t=Meaty) or as a counter hit.
+**[Overhead](https://glossary.infil.net/?t=Overhead_Attack)**: Every character has an overhead move that must be blocked high. Unlike most normals, overheads generally cannot jump-cancel or chain into normals, specials, or Signature Arts. However, they can sometimes [link](https://glossary.infil.net/?t=Link) into light normals; this is easier if the overhead is landed [meaty](https://glossary.infil.net/?t=Meaty) or as a counter hit.
 
 **[Sweep](https://glossary.infil.net/?t=Sweep)**: Unless blocked low, sweeps send opponents into knockdown. Sweeps float opponents above the ground momentarily, allowing for potential ground-to-air combos. Sweeps cannot be canceled into other normals on block.
 
