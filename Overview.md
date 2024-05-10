@@ -1,3 +1,4 @@
+![before](https://github.com/goshoryuu/arena-x-h/assets/168238076/96bf56e7-be17-4526-ba3d-1359636ce2f2)
 ## Battle Format
 **1-v-1**: Battles take place between two individual fighters in a timed round format. A round ends when a character is knocked out or the time limit is reached. In the case of a time-out, the round victory goes to the fighter with more remaining health.
 
@@ -35,6 +36,3 @@ For brevity and consistency, [numpad notation](http://www.dustloop.com/wiki/inde
 
 
 ![numpadNotationBlack](https://github.com/goshoryuu/arena-x-h/assets/168238076/3681f984-d208-498e-b085-154448e7bd87)
-
-***
-![before](https://github.com/goshoryuu/arena-x-h/assets/168238076/96bf56e7-be17-4526-ba3d-1359636ce2f2)
