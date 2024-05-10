@@ -1,5 +1,5 @@
 ![before](https://github.com/goshoryuu/arena-x-h/assets/168238076/96bf56e7-be17-4526-ba3d-1359636ce2f2)
-## Battle Format
+## 1.1: Battle Format
 **1-v-1**: Battles take place between two individual fighters in a timed round format. A round ends when a character is knocked out or the time limit is reached. In the case of a time-out, the round victory goes to the fighter with more remaining health.
 
 **ROUND SYSTEM**: Each round is limited to 120 seconds and each game consists of three rounds at most. These default round settings can be changed.
@@ -17,7 +17,7 @@ There are five **primary** buttons…
 
 … and a taunt button, Ⓣ.
 
-## Advanced Controls
+## 1.2: Advanced Controls
 Some universal actions require a combination of buttons. These techniques and mechanics will be revisited later on, so don’t worry about the details just yet!
 
 |    **Button**    |  **Function**  |
@@ -31,7 +31,7 @@ Some universal actions require a combination of buttons. These techniques and me
 |        ⒶⒷⒸ       |   Ryu cancel   |
 | ⬅️↙️⬇️↘️➡️ + ⒶⒷ or ⒸⒹ |  Signature Art |
 
-## Numerical Notation
+## 1.3: Numerical Notation
 For brevity and consistency, [numpad notation](http://www.dustloop.com/wiki/index.php/Notation) will be used to transcribe inputs.
 
 
