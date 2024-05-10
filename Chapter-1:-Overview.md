@@ -4,7 +4,7 @@
 
 **ROUND SYSTEM**: Each round is limited to 120 seconds and each game consists of three rounds at most. These default round settings can be changed.
 
-## Basic Controls
+## 1.2: Basic Controls
 There are five **primary** buttons…
 
 | **Button** |             **Function**             |
@@ -17,7 +17,7 @@ There are five **primary** buttons…
 
 … and a taunt button, Ⓣ.
 
-## 1.2: Advanced Controls
+## 1.3: Advanced Controls
 Some universal actions require a combination of buttons. These techniques and mechanics will be revisited later on, so don’t worry about the details just yet!
 
 |    **Button**    |  **Function**  |
@@ -31,7 +31,7 @@ Some universal actions require a combination of buttons. These techniques and me
 |        ⒶⒷⒸ       |   Ryu cancel   |
 | ⬅️↙️⬇️↘️➡️ + ⒶⒷ or ⒸⒹ |  Signature Art |
 
-## 1.3: Numerical Notation
+## 1.4: Numerical Notation
 For brevity and consistency, [numpad notation](http://www.dustloop.com/wiki/index.php/Notation) will be used to transcribe inputs.
 
 
