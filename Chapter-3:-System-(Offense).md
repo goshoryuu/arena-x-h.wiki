@@ -3,7 +3,7 @@ All characters have nine basic normal attacks: 5A, 2A, 5B, 2B, 5C, 2C, j.5A, j.5
 Below are some nearly universal traits associated with certain normals:
 * All six grounded normals can be jump-canceled on hit. Only one jump-cancel is allowed per combo; this pertains to special moves that can be jump-canceled as well.
 * All nine universal normals can cancel into special moves and Signature Arts on block or hit, with rare exceptions.
-* All nine universal normals [juggle](https://en.wiktionary.org/wiki/Appendix:Glossary_of_fighting_games#Juggle) airborne opponents at varying angles with varying force and hitstun.
+* All nine universal normals [juggle](https://glossary.infil.net/?t=Juggle) airborne opponents at varying angles with varying force and hitstun.
 * Aside from sweeps, launchers, and a few other exceptions, universal normals generally do not knock opponents off the ground.
 
 ## 3.2: Command Normals
@@ -14,12 +14,12 @@ As is with basic normals, most command normals can be jump-canceled on hit.
 ## 3.3: Normal Attack Archetypes
 Although normals vary between each character, there are some common archetypes:
 
-**Overhead**: Every character has an overhead move that must be blocked high. Unlike most normals, overheads generally cannot jump-cancel or chain into normals, specials, or Signature Arts. However, they can sometimes [link](https://gaming.stackexchange.com/questions/197057/what-is-the-difference-between-a-chain-and-a-link) into light normals; this is easier if the overhead is landed [meaty](https://www.reddit.com/r/StreetFighter/comments/4kdwux/what_is_a_meaty/) or as a counter hit.
+**[Overhead](https://glossary.infil.net/?t=Overhead Attack)**: Every character has an overhead move that must be blocked high. Unlike most normals, overheads generally cannot jump-cancel or chain into normals, specials, or Signature Arts. However, they can sometimes [link](https://glossary.infil.net/?t=Link) into light normals; this is easier if the overhead is landed [meaty](https://glossary.infil.net/?t=Meaty) or as a counter hit.
 
-**Sweep**: Unless blocked low, sweeps send opponents into knockdown. Sweeps float opponents above the ground momentarily, allowing for potential ground-to-air combos. Sweeps cannot be canceled into other normals on block.
+**[Sweep](https://glossary.infil.net/?t=Sweep)**: Unless blocked low, sweeps send opponents into knockdown. Sweeps float opponents above the ground momentarily, allowing for potential ground-to-air combos. Sweeps cannot be canceled into other normals on block.
 
-**Launcher**: Launchers knock the opponent upward and can often lead to juggles or air combos. Some launchers only take effect against airborne opponents; these types usually have stronger anti-air properties to compensate.
+**[Launcher](https://glossary.infil.net/?t=Launcher)**: Launchers knock the opponent upward and can often lead to juggles or air combos. Some launchers only take effect against airborne opponents; these types usually have stronger anti-air properties to compensate.
 
-**Divekick**: Divekicks halt aerial momentum before descending with great speed, carrying airborne opponents to the ground on hit. Unlike most air normals, divekicks can be crouch blocked and cannot cancel into normals. Many are angled such that they can ambiguously cross up opponents. Divekicks are usually unsafe on block but have relatively short recovery time on whiff. Assume divekicks can only be done from neutral and forward jumps unless stated otherwise.
+**[Divekick](https://glossary.infil.net/?t=Divekick)**: Divekicks halt aerial momentum before descending with great speed, carrying airborne opponents to the ground on hit. Unlike most air normals, divekicks can be crouch blocked and cannot cancel into normals. Many are angled such that they can ambiguously cross up opponents. Divekicks are usually unsafe on block but have relatively short recovery time on whiff. Assume divekicks can only be done from neutral and forward jumps unless stated otherwise.
 
-**Vacuum**: The vacuum property causes opponents to slide, fall, or launch inward on hit. Some special moves also have this property. 
+**[Vacuum](https://glossary.infil.net/?t=Vacuum)**: The vacuum property causes opponents to slide, fall, or launch inward on hit. Some special moves also have this property. 
