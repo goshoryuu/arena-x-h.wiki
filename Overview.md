@@ -34,5 +34,4 @@ Some universal actions require a combination of buttons. These techniques and me
 
 ## Numerical Notation
 For brevity and consistency, [numpad notation](http://www.dustloop.com/wiki/index.php/Notation) will be used to transcribe inputs.
-
-![numpadNotationBlack](https://github.com/goshoryuu/arena-x-h/assets/168238076/42d89e6b-e23e-43f4-8c51-03eb0001d185)
+![numpadNotationBlack](https://github.com/goshoryuu/arena-x-h/assets/168238076/3681f984-d208-498e-b085-154448e7bd87)
