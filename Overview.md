@@ -24,7 +24,7 @@ Some universal actions require a combination of buttons. These techniques and me
 |:----------------:|:--------------:|
 |        ⒶⒹ        |      throw     |
 |      ⬅ + ⒶⒹ      | backward throw |
-|      ⮕ + ⒶⒷ      |  forward dash  |
+|      ⭢ + ⒶⒷ      |  forward dash  |
 |      ⬅ + ⒶⒷ      |    backdash    |
 |    ⬊ or ⬋ + ⒷⒸ   |       hop      |
 |        ⒸⒹ        |   Gyo vision   |
