@@ -18,7 +18,7 @@ Ko-enhanced normals, special moves, offensive Nen abilities, and Signature Arts 
 | enhanced hop          | 5 ~ 1/2/3 ~ hop or 4/5/6 + BC     |
 | wall-jump             | j.9 (near a wall)                 |
 
-**Backdashes** have some startup invincibility, making them helpful for avoiding attacks,
+**Backdashes** have some startup invincibility, making them helpful for avoiding attacks.
 
 **Dash-blocking** allows for careful approach.
 
@@ -26,8 +26,6 @@ Ko-enhanced normals, special moves, offensive Nen abilities, and Signature Arts 
 
 **Enhanced hops** do not reach higher but travel faster and cover about as much horizontal distance as regular jumps.
 
-Enhanced movement inputs must be started from a neutral stick position.
-
-Characters may only turn around in mid-air when airborne via enhanced movement or a mid-air jump (character-specific), in which case they turn around automatically.
+Enhanced movement inputs must be started from a neutral stick position. Characters may only turn around in mid-air when airborne via enhanced movement or a mid-air jump (character-specific), in which case they turn around automatically.
 
 *Note: In the table above, > denotes canceling, ~ denotes immediate progression in the input sequence, and [x] denotes holding x input.*
