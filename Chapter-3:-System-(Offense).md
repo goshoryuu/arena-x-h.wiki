@@ -1,10 +1,14 @@
 ## 3.1: Basic Normals
 All characters have nine basic normal attacks: 5A, 2A, 5B, 2B, 5C, 2C, j.5A, j.5B, j.5C.
 Below are some nearly universal traits associated with certain normals:
-* All six grounded normals can be jump-canceled on hit. Only one jump-cancel is allowed per combo; this pertains to special moves that can be jump-canceled as well.
-* All nine universal normals can cancel into special moves and Signature Arts on block or hit, with rare exceptions.
-* All nine universal normals [juggle](https://glossary.infil.net/?t=Juggle) airborne opponents at varying angles with varying force and hitstun.
-* Aside from sweeps, launchers, and a few other exceptions, universal normals generally do not knock opponents off the ground.
+
+All six grounded normals can be jump-canceled on hit. Only one jump-cancel is allowed per combo; this pertains to special moves that can be jump-canceled as well.
+
+All nine universal normals can cancel into special moves and Signature Arts on block or hit, with rare exceptions.
+
+All nine universal normals [juggle](https://glossary.infil.net/?t=Juggle) airborne opponents at varying angles with varying force and hitstun.
+
+Aside from sweeps, launchers, and a few other exceptions, universal normals generally do not knock opponents off the ground.
 
 ## 3.2: Command Normals
 Characters can use command normals by pressing specific combinations of 1/3/4/6 and A/B/C on the ground or 1/2/3/6/7/8/9 + A/B/C in the air. Many command normals have special properties or unique hitboxes; for example, Gon’s 6B is an [upward kick](https://i.imgur.com/mDgttIi.png) that can potentially launch opponents.
