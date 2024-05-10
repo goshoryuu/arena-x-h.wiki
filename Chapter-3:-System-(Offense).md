@@ -27,7 +27,7 @@ Although normals vary between each character, there are some common archetypes:
 ## Normal Chains
 Most normals can be canceled, or *chained*, into other normals on block or hit, resulting in the successive move’s startup interrupting the initial move’s recovery. The universal progression for chaining normals is A > B > C, though some characters are able to freely [reverse beat](https://glossary.infil.net/?t=Reverse_Beat) under certain conditions. Air normals can be chained in any order. Normals of the same level — for instance, 5B and 2B — can generally cancel into one another. Most 5A and 2A normals can cancel into themselves on hit and block.
 
-## Ko (硬) Normals
+## 3.4: Ko (硬) Normals
 Some normals can be enhanced with [Ko](https://i.imgur.com/asgqWy8.png) in exchange for some **aura** (explained in Chapter 5.1) and a longer startup; this in turn improves hitstun, damage, and knockback. Ko also grants armor and deals chip damage on block. To use Ko with an applicable normal, press H in tandem with the usual input.
 
 Every character can enhance 5C with Ko; the resulting 5CH is a horizontal launcher with wall-bound properties. Aside from the universal 5CH, the assortment of normals which can be enhanced with Ko is character-specific. Being hit while using Ko results in a drastic counter (explained in the next section). Landing a counter hit with Ko also results in a drastic counter.
