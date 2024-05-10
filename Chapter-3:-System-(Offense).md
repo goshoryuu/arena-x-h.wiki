@@ -22,4 +22,11 @@ Although normals vary between each character, there are some common archetypes:
 
 **[Divekick](https://glossary.infil.net/?t=Divekick)**: Divekicks halt aerial momentum before descending with great speed, carrying airborne opponents to the ground on hit. Unlike most air normals, divekicks can be crouch blocked and cannot cancel into normals. Many are angled such that they can ambiguously cross up opponents. Divekicks are usually unsafe on block but have relatively short recovery time on whiff. Assume divekicks can only be done from neutral and forward jumps unless stated otherwise.
 
-**[Vacuum](https://glossary.infil.net/?t=Vacuum)**: The vacuum property causes opponents to slide, fall, or launch inward on hit. Some special moves also have this property. 
+**[Vacuum](https://glossary.infil.net/?t=Vacuum)**: The vacuum property causes opponents to slide, fall, or launch inward on hit. Some special moves also have this property.
+
+## Normal Chains
+Most normals can be canceled, or *chained*, into other normals on block or hit, resulting in the successive move’s startup interrupting the initial move’s recovery. The universal progression for chaining normals is A > B > C, though some characters are able to freely [reverse beat](https://glossary.infil.net/?t=Reverse_Beat) under certain conditions. Air normals can be chained in any order. Normals of the same level — for instance, 5B and 2B — can generally cancel into one another. Most 5A and 2A normals can cancel into themselves on hit and block.
+
+## Ko Normals
+Some normals can be enhanced with [Ko](https://i.imgur.com/asgqWy8.png) in exchange for some **aura** (explained in Chapter 5.1) and a longer startup; this in turn improves hitstun, damage, and knockback. Ko also grants armor and deals chip damage on block. To use Ko with an applicable normal, hold the input instead of pressing it.
+Every character can enhance 5C with Ko; the resulting 5[C] is a horizontal launcher with wall-bound properties. Aside from the universal 5[C], the assortment of normals which can be enhanced with Ko is character-specific. Being hit while using Ko results in a drastic counter (explained in the next section). Landing a counter hit with Ko also results in a drastic counter.
