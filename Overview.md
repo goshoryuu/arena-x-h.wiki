@@ -23,7 +23,7 @@ Some universal actions require a combination of buttons. These techniques and me
 |    **Button**    |  **Function**  |
 |:----------------:|:--------------:|
 |        ⒶⒹ        |      throw     |
-|      🡐 + ⒶⒹ      | backward throw |
+|      ← + ⒶⒹ      | backward throw |
 |      🡒 + ⒶⒷ      |  forward dash  |
 |      🡐 + ⒶⒷ      |    backdash    |
 |    🡖 or 🡗 + ⒷⒸ   |       hop      |
