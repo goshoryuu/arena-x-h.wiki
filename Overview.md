@@ -23,13 +23,13 @@ Some universal actions require a combination of buttons. These techniques and me
 |    **Button**    |  **Function**  |
 |:----------------:|:--------------:|
 |        ⒶⒹ        |      throw     |
-|      ← + ⒶⒹ      | backward throw |
-|      → + ⒶⒷ      |  forward dash  |
-|      ← + ⒶⒷ      |    backdash    |
-|    ↘ or ↙ + ⒷⒸ   |       hop      |
+|      back + ⒶⒹ      | backward throw |
+|      forward + ⒶⒷ      |  forward dash  |
+|      back + ⒶⒷ      |    backdash    |
+|    down-right or down-left + ⒷⒸ   |       hop      |
 |        ⒸⒹ        |   Gyo vision   |
 |        ⒶⒷⒸ       |   Ryu cancel   |
-| ←↙↓↘→ + ⒶⒷ or ⒸⒹ |  Signature Art |
+| half-circle forward + ⒶⒷ or ⒸⒹ |  Signature Art |
 
 ## Numerical Notation
 For brevity and consistency, [numpad notation](http://www.dustloop.com/wiki/index.php/Notation) will be used to transcribe inputs.
