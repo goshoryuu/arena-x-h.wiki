@@ -1,5 +1,5 @@
 ## 3.1: Basic Normals
-All characters have nine basic normal attacks: 5A, 2A, 5B, 2B, 5C, 2C, j.A, j.B, j.C.
+All characters have nine basic normal attacks: 5A, 2A, 5B, 2B, 5C, 2C, j.5A, j.5B, j.5C.
 There are some universal traits associated with certain normals:
 * 5A comes out quickly and can be jump-canceled on block.
 * 2B hits low.
