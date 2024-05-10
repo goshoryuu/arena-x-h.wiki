@@ -5,3 +5,17 @@ Ko-enhanced normals, special moves, offensive Nen abilities, and Signature Arts 
 
 ## 2.2: Movement
 
+| **Action**            | **Input**           |
+|:---------------------:|:-------------------:|
+| forward dash (f-dash) | 656 or 6AB          |
+| run                   | 65[6] or [6]AB      |
+| backdash (b-dash)     | 454 or 4AB          |
+| dash-block            | f-dash > 4/1        |
+| crouch                | 1/2/3               |
+| jump                  | 7/8/9               |
+| hop                   | 7/8/9 ~ 1/2/3/4/5/6 |
+| hop (alt.)            | 1/2/3 + BC          |
+| enhanced jump         | 5 ~ 1/2/3 ~ 7/8/9   |
+| enhanced hop          | 5 ~ 1/2/3 ~ hop     |
+| enhanced hop (alt.)   | 4/5/6 + BC          |
+| wall-jump             | j.9                 |
