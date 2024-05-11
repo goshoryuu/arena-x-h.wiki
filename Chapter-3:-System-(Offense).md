@@ -7,8 +7,9 @@ All characters have nine basic normal attacks:
 These basic normals have some universal traits:
 
 * all nine universal normals can cancel into special moves and Signature Arts on block or hit, with rare exceptions.
-* all nine universal normals [juggle](https://glossary.infil.net/?t=Juggle) airborne opponents at varying angles with varying force and hitstun
-* all six grounded normals can be canceled into a jump on hit; only one jump-cancel is allowed per combo — this pertains to special moves that can be jump-canceled as well
+* all nine universal normals [juggle](https://glossary.infil.net/?t=Juggle) airborne opponents at varying angles with varying force and [hitstun](https://glossary.infil.net/?t=Hit_Stun)
+* all six grounded normals can be canceled into a jump on hit
+    * only one jump-cancel is allowed per combo, except in special cases
 * aside from sweeps, launchers, and a few other exceptions, universal normals generally do not knock opponents off the ground.
 
 ## 3.2: Command Normals
@@ -35,8 +36,10 @@ Most normals can be canceled, or *chained*, into other normals on block or hit, 
 ## 3.4: Ko (硬) Normals
 Some normals can be enhanced with [Ko](https://i.imgur.com/asgqWy8.png) in exchange for some **aura** (explained in Chapter 5.1) and a longer startup; this in turn improves hitstun, damage, and knockback. Ko also grants armor and deals chip damage on block. To use Ko with an applicable normal, press H in tandem with the usual input.
 
-Every character can enhance 5C with Ko; the resulting 5CH is a horizontal launcher with wall-bound properties. Aside from the universal 5CH, the assortment of normals which can be enhanced with Ko is character-specific. Being hit while using Ko results in a drastic counter (explained in the next section). Landing a counter hit with Ko also results in a drastic counter.
+Every character can enhance 5C with Ko; the resulting 5CH is a horizontal launcher with wall-bound properties. Aside from the universal 5CH, the assortment of normals which can be enhanced with Ko is character-specific. Being hit while using Ko results in a drastic counter (explained in section 3.7). Landing a counter hit with Ko also results in a drastic counter.
 
-## 3.5: Counter Hits
-Hitting an opponent during their attack’s startup or recovery results in a [counter hit](https://glossary.infil.net/?t=Counter%20Hit). Counter hits result in increased damage, hitstun, and [hitstop](https://glossary.infil.net/?t=Hitstop), the extent to which is generally proportional to the move’s base properties. For example, overhead normals usually cannot combo into anything but can link into 5A on counter hit. Certain moves receive special benefits on counter hit; Gon’s [6B](https://i.imgur.com/7BfMZyl.png) is one such example.
-A second type of counter hit called drastic counter results from disparities in aura reinforcement and grants even larger increases in damage, hitstun, and hitstop.
+## 3.7: Counter Hits
+Hitting an opponent during their attack’s startup or recovery results in a [counter hit](https://glossary.infil.net/?t=Counter_Hit). Counter hits deal increased damage, hitstun, and [hitstop](https://glossary.infil.net/?t=Hitstop), the extent to which is generally proportional to the move’s base properties. For example, overhead normals usually cannot combo into anything but can link into 5A on counter hit. Certain moves gain additional effects when landed as counter hits.
+
+There is a more severe version of counter hits called **drastic counters**; these result from disparities in aura reinforcement and deal even greater levels of damage, hitstun, and hitstop.
+
