@@ -1,5 +1,9 @@
 ## 3.1: Basic Normals
-All characters have nine basic normal attacks: 5A, 2A, 5B, 2B, 5C, 2C, j.5A, j.5B, j.5C.
+All characters have nine basic normal attacks:
+* standing normals: 5A, 5B, 5C
+* crouching normals: 2A, 2B, 2C
+* mid-air normals: j.5A, j.5B, j.5C
+
 Below are some nearly universal traits associated with certain normals:
 
 All six grounded normals can be jump-canceled on hit. Only one jump-cancel is allowed per combo; this pertains to special moves that can be jump-canceled as well.
