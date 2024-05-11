@@ -36,10 +36,18 @@ Most normals can be canceled, or *chained*, into other normals on block or hit, 
 ## 3.4: Ko (硬) Normals
 Some normals can be enhanced with [Ko](https://i.imgur.com/asgqWy8.png) in exchange for some **aura** (explained in Chapter 5.1) and a longer startup; this in turn improves hitstun, damage, and knockback. Ko also grants armor and deals chip damage on block. To use Ko with an applicable normal, press H in tandem with the usual input.
 
-Every character can enhance 5C with Ko; the resulting 5CH is a horizontal launcher with wall-bound properties. Aside from the universal 5CH, the assortment of normals which can be enhanced with Ko is character-specific. Being hit while using Ko results in a drastic counter (explained in section 3.7). Landing a counter hit with Ko also results in a drastic counter.
+Every character can enhance 5C with Ko; the resulting 5CH is a horizontal launcher with wall-bound properties. Aside from the universal 5CH, the assortment of normals which can be enhanced with Ko is character-specific. Being hit while using Ko results in a drastic counter (explained in [Section 3.7](https://github.com/goshoryuu/arena-x-h/wiki/Chapter-3%3A-System-%28Offense%29#37-counter-hits)). Landing a counter hit with Ko also results in a drastic counter.
+
+## 3.5: Special Moves
+Every character can access unique special moves with motion inputs + A/B/C/D. Common motion inputs include 236 (quarter-circle forward), 214 (quarter-circle back), 623 (dragon punch), and 22 (down twice). These moves often carry properties and effects that normals do not. Special moves can be canceled from normals and into Signature Arts on hit or block. Specials are categorized as follows:
+Three-variation: Many special moves have three variations, each with varying frame data, power, and effects. These specials are bound to a specific motion input + A/B/C, with the C variation being an EX move that provides upgraded utility for the cost of 25 units of .aura..
+Two-variation: Specials with two variations are usually bound to motion inputs + A/B or C/D and do not have EX versions. 
+Single-variation: Relatively self-explanatory. Specials with one variation are most commonly bound to motion inputs + D or H, though A, B, and C are sometimes used as well. Some single-variation moves cost 25 units of **aura** to use and are therefore classified as EX moves.
+
+## 3.6: Nen Abilities
 
 ## 3.7: Counter Hits
-Hitting an opponent during their attack’s startup or recovery results in a [counter hit](https://glossary.infil.net/?t=Counter_Hit). Counter hits deal increased damage, hitstun, and [hitstop](https://glossary.infil.net/?t=Hitstop), the extent to which is generally proportional to the move’s base properties. For example, overhead normals usually cannot combo into anything but can link into 5A on counter hit. Certain moves gain additional effects when landed as counter hits.
+Hitting an opponent during their attack’s startup or recovery results in a [counter hit](https://glossary.infil.net/?t=Counter_Hit). Counter hits deal increased damage, hitstun, and [hitstop](https://glossary.infil.net/?t=Hitstop), the extent to which is generally proportional to the move’s base properties. Certain moves gain additional effects when landed as counter hits.
 
 There is a more severe version of counter hits called **drastic counters**; these result from disparities in aura reinforcement and deal even greater levels of damage, hitstun, and hitstop.
 
