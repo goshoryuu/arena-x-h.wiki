@@ -1,5 +1,5 @@
 ## 3.1: Standard Normals
-All characters have nine standard (universal) [normal attacks](https://glossary.infil.net/?t=Normal):
+All characters have nine standard [normal attacks](https://glossary.infil.net/?t=Normal):
 * standing normals: 5A, 5B, 5C
 * crouching normals: 2A, 2B, 2C
 * mid-air normals: j.5A, j.5B, j.5C
