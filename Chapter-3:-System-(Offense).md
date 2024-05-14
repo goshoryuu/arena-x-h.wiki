@@ -1,28 +1,27 @@
-## 3.1: Basic Normals
-All characters have nine basic normal attacks:
+## 3.1: Standard Normals
+All characters have nine standard (universal) [normal attacks](https://glossary.infil.net/?t=Normal):
 * standing normals: 5A, 5B, 5C
 * crouching normals: 2A, 2B, 2C
 * mid-air normals: j.5A, j.5B, j.5C
 
-These basic normals have some universal traits:
+These standard normals share some common traits:
 
-* all nine universal normals can cancel into special moves and Signature Arts on block or hit, with rare exceptions.
-* all nine universal normals [juggle](https://glossary.infil.net/?t=Juggle) airborne opponents at varying angles with varying force and [hitstun](https://glossary.infil.net/?t=Hit_Stun)
-* all six grounded normals can be canceled into a jump on hit
-    * only one jump-cancel is allowed per combo, except in special cases
-* aside from sweeps, launchers, and a few other exceptions, universal normals generally do not knock opponents off the ground.
+* all nine standard normals can cancel into special moves and Signature Arts on block or hit, with rare exceptions
+* all nine standard normals [juggle](https://glossary.infil.net/?t=Juggle) airborne opponents at varying angles with varying force and [hitstun](https://glossary.infil.net/?t=Hit_Stun)
+* all six grounded standard normals can be canceled into a jump on hit
+* aside from sweeps, launchers, and a few other exceptions, standard normals generally do not knock grounded opponents into the air
 
-## 3.2: Command Normals
-Characters can use command normals by pressing specific combinations of 1/3/4/6 and A/B/C on the ground or 1/2/3/6/7/8/9 + A/B/C in the air. Many command normals have special properties or unique hitboxes; for example, Gon’s 6B is an [upward kick](https://i.imgur.com/mDgttIi.png) that can potentially launch opponents.
+## 3.2: Unique Normals
+[Unique normals](https://glossary.infil.net/?t=Command_Normal) are performed via specific combinations of 1/3/4/6 and A/B/C on the ground or 1/2/3/6/7/8/9 + A/B/C in the air. Many unique normals carry special properties; for example, Gon’s 6B is an [upward kick](https://i.imgur.com/mDgttIi.png) that can potentially launch opponents.
 
-As is with basic normals, most command normals can be jump-canceled on hit.
+As is with standard normals, most unique normals can be jump-canceled on hit.
 
 ## 3.3: Normal Attack Archetypes
 Although normals vary between each character, there are some common archetypes:
 
-**[Overhead](https://glossary.infil.net/?t=Overhead_Attack)**: Almost every character has at least one standing overhead normal that must be blocked high. Unlike most normals, overheads generally cannot jump-cancel or chain into normals, specials, or Signature Arts. However, they can sometimes [link](https://glossary.infil.net/?t=Link) into light normals; this is easier if the overhead is landed [meaty](https://glossary.infil.net/?t=Meaty) or as a counter hit.
-
 **[Sweep](https://glossary.infil.net/?t=Sweep)**: Unless blocked low, sweeps send opponents into knockdown. Sweeps float opponents above the ground momentarily, allowing for potential ground-to-air combos. Sweeps cannot be canceled into other normals on block.
+
+**[Overhead](https://glossary.infil.net/?t=Overhead_Attack)**: Almost every character has at least one standing overhead normal that must be blocked high. Unlike most normals, overheads generally cannot jump-cancel or chain into normals, specials, or Signature Arts. However, they can sometimes [link](https://glossary.infil.net/?t=Link) into light normals; this is easier if the overhead is landed [meaty](https://glossary.infil.net/?t=Meaty) or as a counter hit.
 
 **[Launcher](https://glossary.infil.net/?t=Launcher)**: Launchers knock the opponent upward and can often lead to juggles or air combos. Some launchers only take effect against airborne opponents; these types usually have stronger anti-air properties to compensate.
 
@@ -39,10 +38,13 @@ Some normals can be enhanced with [Ko](https://i.imgur.com/asgqWy8.png) in excha
 Every character can enhance 5C with Ko; the resulting 5CH is a horizontal launcher with wall-bound properties. Aside from the universal 5CH, the assortment of normals which can be enhanced with Ko is character-specific. Being hit while using Ko results in a drastic counter (explained in [Section 3.7](https://github.com/goshoryuu/arena-x-h/wiki/Chapter-3%3A-System-%28Offense%29#37-counter-hits)). Landing a counter hit with Ko also results in a drastic counter.
 
 ## 3.5: Special Moves
-Every character can access unique special moves with motion inputs + A/B/C/D. Common motion inputs include 236 (quarter-circle forward), 214 (quarter-circle back), 623 (dragon punch), and 22 (down twice). These moves often carry properties and effects that normals do not. Special moves can be canceled from normals and into Signature Arts on hit or block. Specials are categorized as follows:
-Three-variation: Many special moves have three variations, each with varying frame data, power, and effects. These specials are bound to a specific motion input + A/B/C, with the C variation being an EX move that provides upgraded utility for the cost of 25 units of .aura..
-Two-variation: Specials with two variations are usually bound to motion inputs + A/B or C/D and do not have EX versions. 
-Single-variation: Relatively self-explanatory. Specials with one variation are most commonly bound to motion inputs + D or H, though A, B, and C are sometimes used as well. Some single-variation moves cost 25 units of **aura** to use and are therefore classified as EX moves.
+Every character can access unique special moves with motion inputs + A/B/C/D/H. Common motion inputs include 236 (quarter-circle forward), 214 (quarter-circle back), 623 (dragon punch), and 22 (down twice). These moves often carry properties and effects that normals do not. Special moves can be canceled from normals and into Signature Arts on hit or block. Specials are categorized as follows:
+
+**Three-variation**: Many special moves have three variations, each with varying frame data, power, and effects. These specials are bound to a specific motion input + A/B/C, with the C variation being an EX move that provides upgraded utility for the cost of 25 units of **aura**.
+
+**Two-variation**: Specials with two variations are usually bound to motion inputs + A/B or C/D and do not have EX versions.
+
+**Single-variation**: Relatively self-explanatory. Specials with one variation are most commonly bound to motion inputs + D or H, though A, B, and C are sometimes used as well. Some single-variation moves cost 25 units of **aura** to use and are therefore classified as EX moves.
 
 ## 3.6: Nen Abilities
 
