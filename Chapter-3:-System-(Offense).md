@@ -47,6 +47,7 @@ Every character can access unique special moves with motion inputs + A/B/C/D/H. 
 **Single-variation**: Relatively self-explanatory. Specials with one variation are most commonly bound to motion inputs + D or H, though A, B, and C are sometimes used as well. Some single-variation moves cost 25 units of **aura** to use and are therefore classified as EX moves.
 
 ## 3.6: Nen Abilities
+Each character has a system of [Nen abilities](https://i.imgur.com/qGEfdDl.png) tied to the H button in some way. The mechanics and properties of Nen abilities vary widely between each character, though most abilities can generally be canceled into from normals. Some characters must meet certain conditions in order to use their abilities.
 
 ## 3.7: Counter Hits
 Hitting an opponent during their attack’s startup or recovery results in a [counter hit](https://glossary.infil.net/?t=Counter_Hit). Counter hits deal increased damage, hitstun, and [hitstop](https://glossary.infil.net/?t=Hitstop), the extent to which is generally proportional to the move’s base properties. Certain moves gain additional effects when landed as counter hits.
